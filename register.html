@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Swiftcart</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@1,900&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/1ba2cf90f3.js" crossorigin="anonymous"></script>
+    <link rel="shortcut icon" href="./assests/Citycons_bag-512.webp" type="image/x-icon">
+</head>
+
+<body>
+
+    <section class="register-section">
+
+        <nav>
+
+            <span><a href="index.html"><i class="fas fa-shopping-bag"></i> Swiftcart</a></span>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="login.html">login</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><span onclick="openBucket()"><i class="fas fa-shopping-cart"></i></span>
+                    <span class="items-count"></span>
+                </li>
+
+            </ul>
+
+            <span onclick="openBucket()" class="cart-icon"><i class="fas fa-shopping-cart"></i></span>
+
+        </nav>
+		    
+            <form name="myform2" action="register.php" method="POST">
+            <h2>REGISTER HERE</h2>
+			<br>
+            <p>Username</p>
+            <input type="text" name="uname1" placeholder="Enter Username" required="">
+
+            <p>Email</p>
+            <input type="Email" name="email" placeholder="Enter email id" required="">
+
+            <p>Password</p>
+            <input type="password" name="upswd1" placeholder="Enter Password" required="">
+
+            <p>Retype Password</p>
+            <input type="password" name="upswd2" placeholder="Re-Enter Password" required=""><br><br>
+
+            <input type="submit" name="" value="Register">
+
+            <br><br>
+            <a href="index.html">existing user, login !?</a>
+        </form>
+        
+            </form>
+
+        </main>
+
+    </section>
+
+
+</body>
+
+</html>

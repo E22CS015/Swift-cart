@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - Swiftcart</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@1,900&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/1ba2cf90f3.js" crossorigin="anonymous"></script>
+    <link rel="shortcut icon" href="./assests/Citycons_bag-512.webp" type="image/x-icon">
+</head>
+
+<body>
+
+    <section class="payment-section">
+
+        <nav>
+
+            <span><a href="index.html"><i class="fas fa-shopping-bag"></i> Swiftcart</a></span>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Sales</a></li>
+                <li><a href="">Contact</a></li>
+                <li><span onclick="openBucket()"><i class="fas fa-shopping-cart"></i></span>
+                    <span class="items-count"></span>
+                </li>
+
+            </ul>
+
+            <span onclick="openBucket()" class="cart-icon"><i class="fas fa-shopping-cart"></i></span>
+
+        </nav>
+
+        <main class="payment-main">
+
+            <form id="paymentForm">
+
+                <h2>Payment Details</h2>
+
+                <div class="form-group">
+                    <label for="cardNumber">Card Number</label>
+                    <input type="text" id="cardNumber" name="cardNumber" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="expiryDate">Expiry Date</label>
+                    <input type="text" id="expiryDate" name="expiryDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="cvv">CVV</label>
+                    <input type="text" id="cvv" name="cvv" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="nameOnCard">Name on Card</label>
+                    <input type="text" id="nameOnCard" name="nameOnCard" required>
+                </div>
+
+                <button type="submit">Pay Now</button>
+
+            </form>
+
+        </main>
+
+    </section>
+
+    <script>
+
+        document.getElementById('paymentForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            const cardNumber = document.getElementById('cardNumber').value;
+            const expiryDate = document.getElementById('expiryDate').value;
+            const cvv = document.getElementById('cvv').value;
+            const nameOnCard = document.getElementById('nameOnCard').value;
+
+            // Here you can add your payment processing logic, e.g., sending a request to a payment gateway
+            console.log('Card Number:', cardNumber);
+            console.log('Expiry Date:', expiryDate);
+            console.log('CVV:', cvv);
+            console.log('Name on Card:', nameOnCard);
+
+            // Redirect to a thank you page or order confirmation page
+            window.location.href = 'thankyou.html';
+        });
+
+    </script>
+
+</body>
+
+</html>
